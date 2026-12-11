@@ -1,0 +1,18 @@
+# Ignoring installed dependencies and generated output
+node_modules/
+dist/
+dist-ssr/
+.vite/
+coverage/
+
+# Keeping local environment settings private while allowing the example file
+.env
+.env.*
+!.env.example
+
+# Ignoring logs and macOS folder metadata
+*.log
+.DS_Store
+
+# Keeping project notes local
+/notes/
