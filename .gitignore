@@ -15,4 +15,6 @@ coverage/
 .DS_Store
 
 # Keeping project notes local
-/notes/
+/notes/*
+
+!/notes/.gitkeep
